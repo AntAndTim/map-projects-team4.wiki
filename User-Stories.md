@@ -11,7 +11,7 @@
 | As a teacher, I want to be able to simply import/export the questions/answers | S        |
 | As a teacher, I want to be able to simply import/export the statistics | S        |
 | As a student, I want to be able to know right away if I gave the correct answer | S        |
-| As a student, I want to have explanations for each question  |          |
+| As a student, I want to have explanations for each question  |    S      |
 | As a teacher, I want to be able to simply import/export the questions/answers in a format compatible with Moodle | C        |
 | As a teacher, I want to have the list of players and their score | C        |
 | As a student, I want to have reminders about quizzes         | C        |
